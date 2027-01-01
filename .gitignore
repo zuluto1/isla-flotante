@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Local config / temporary files
+config.toml
+*.log
+*.pdb
+*.res
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
